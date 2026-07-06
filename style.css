@@ -1,0 +1,31 @@
+/* .col-md-4{
+    background-color: #476c90;
+} */
+.progress-bar{
+    background-color: #3a925a;
+    height: 20px;
+}
+.card{
+    border-radius: 20px;
+     width: 90%;   
+}
+.card-body{
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 20px; 
+}
+section {
+    scroll-margin-top: 80px;
+}
+.project-card{
+    border-radius: 20px;
+    overflow: auto;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+*{
+    scroll-behavior: smooth;
+}
